@@ -1,0 +1,38 @@
+# =================================================================
+# === EKF Configuration for mobile_robotics_update (Corrected) ===
+# =================================================================
+ekf_filter_node:
+  ros__parameters:
+    # --- General Settings ---
+    frequency: 30.0             # ความถี่ในการทำงานของ EKF (Hz)
+    two_d_mode: true            # โหมด 2 มิติ เหมาะสำหรับหุ่นยนต์ภาคพื้น
+    publish_tf: true            # ให้ EKF broadcast transform จาก odom -> base_footprint
+
+    # --- Frame Definitions (สำคัญมาก) ---
+    map_frame: map              # Frame ของแผนที่ (ปกติจะมาจาก AMCL)
+    odom_frame: odom            # Frame ของ Odometry (จุดเริ่มต้นของหุ่นยนต์)
+    base_link_frame: base_link # Frame หลักของหุ่นยนต์ที่ติดกับพื้น
+    world_frame: odom           # Frame อ้างอิงของโลก คือ odom
+
+    # =================================================================
+    # --- Sensor Inputs ---
+    # =================================================================
+
+    # --- Input 0: Odometry จากล้อ (Wheel Odometry) ---
+    odom0: /odom/raw            # <--- !! แก้ไข !! รับข้อมูลจาก Topic ใหม่
+    odom0_config: [true,  true,  false,  # [X, Y, Z]
+                   false, false, true,   # [Roll, Pitch, Yaw]
+                   false, false, false,  # [Vx, Vy, Vz]
+                   false, false, false,  # [Vroll, Vpitch, Vyaw]
+                   false, false, false]  # [Ax, Ay, Az]
+    odom0_differential: false
+
+    # --- Input 1: ข้อมูลดิบจาก IMU (IMU Data) ---
+    imu0: /imu/data_raw         # <--- !! แก้ไข !! รับข้อมูลจาก Topic ที่ micro-ROS ส่งมา
+    imu0_config: [false, false, false,  # [X, Y, Z]
+                  true,  true,  true,   # [Roll, Pitch, Yaw] <--- !! แก้ไข !! เปิดใช้งาน Angular Velocity ทั้งหมด
+                  false, false, false,  # [Vx, Vy, Vz]
+                  false, false, false,  # [Vroll, Vpitch, Vyaw]
+                  false, false, false]  # [Ax, Ay, Az]
+    imu0_differential: false
+    imu0_remove_gravitational_acceleration: true # <--- สำคัญมาก! สำหรับ IMU ที่ไม่มี filter

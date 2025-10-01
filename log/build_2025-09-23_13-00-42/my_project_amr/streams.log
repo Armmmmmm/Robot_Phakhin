@@ -1,0 +1,27 @@
+[0.007s] Invoking command in '/home/arm/amr_ws/build/my_project_amr': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/amr_ws/build/my_project_amr -- -j12 -l12
+[0.027s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.115s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.141s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.143s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.148s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.155s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.164s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.187s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.188s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.202s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.236s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[0.237s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[0.257s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.275s] -- Found ros2_control: 2.52.0 (/opt/ros/humble/share/ros2_control/cmake)
+[0.275s] -- Found controller_manager: 2.52.0 (/opt/ros/humble/share/controller_manager/cmake)
+[0.352s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_target_dependencies/cmake/ament_target_dependencies.cmake:77 (message):
+[0.353s]   ament_target_dependencies() the passed package name 'nav2_msgs' was not
+[0.353s]   found before
+[0.353s] Call Stack (most recent call first):
+[0.353s]   CMakeLists.txt:25 (ament_target_dependencies)
+[0.353s] 
+[0.353s] [0m
+[0.353s] -- Configuring incomplete, errors occurred!
+[0.353s] See also "/home/arm/amr_ws/build/my_project_amr/CMakeFiles/CMakeOutput.log".
+[0.356s] gmake: *** [Makefile:267: cmake_check_build_system] Error 1
+[0.358s] Invoked command in '/home/arm/amr_ws/build/my_project_amr' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/amr_ws/build/my_project_amr -- -j12 -l12

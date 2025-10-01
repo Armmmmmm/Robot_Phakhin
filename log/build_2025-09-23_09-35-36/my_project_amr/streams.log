@@ -1,0 +1,65 @@
+[0.008s] Invoking command in '/home/arm/amr_ws/build/my_project_amr': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/amr_ws/build/my_project_amr -- -j12 -l12
+[0.043s] [100%] Built target laser_filter_node
+[0.052s] Invoked command in '/home/arm/amr_ws/build/my_project_amr' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/amr_ws/build/my_project_amr -- -j12 -l12
+[0.059s] Invoking command in '/home/arm/amr_ws/build/my_project_amr': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/amr_ws/build/my_project_amr
+[0.063s] -- Install configuration: ""
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/lib/my_project_amr/laser_filter_node
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes/Left_Wheel.STL
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes/Lidar_Link.STL
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes/Right_Wheel.STL
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes/base_footprint.STL
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes/base_link.STL
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/AMR_project_release_Mk2.xacro
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/mediguide_Mk7.xacro
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/Security_Robot_Mark_20 .bak
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/AMR_project_release_Mk6.xacro
+[0.063s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/AllPart_ROS_1.xacro
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/trackbot_URDF_V0.3.xacro
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/MK_1.SLDASM.xacro
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/Gazabo_plugin.xacro
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/Security_Robot_Mark_20.xacro
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/command.txt
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/lidar.xacro
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/robotCore.urdf.xacro
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/inertial_macros.xacro
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/ros2_control.xacro
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/simulation.launch.py
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/amr_rviz.launch.py
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/rsp.launch.py
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/test_robot.launch.py
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/view_map.launch.py
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/cartographer.launch.py
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/amr_gazebo.launch.py
+[0.064s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/amr_simulation.launch.py
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/controllers.yaml
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/mapper_params_online_async.yaml
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/ekf.yaml
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/nav2_params.yaml
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/map
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/map/my_map_serial.posegraph
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/map/my_map_serial.data
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/map/my_map_save.yaml
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/map/my_map_save.pgm
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/worlds
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/worlds/map.world
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/worlds/Model2.world
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/ament_index/resource_index/package_run_dependencies/my_project_amr
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/ament_index/resource_index/parent_prefix_path/my_project_amr
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/environment/ament_prefix_path.sh
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/environment/ament_prefix_path.dsv
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/environment/path.sh
+[0.064s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/environment/path.dsv
+[0.065s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/local_setup.bash
+[0.065s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/local_setup.sh
+[0.065s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/local_setup.zsh
+[0.065s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/local_setup.dsv
+[0.065s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/package.dsv
+[0.065s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/ament_index/resource_index/packages/my_project_amr
+[0.065s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/cmake/my_project_amrConfig.cmake
+[0.065s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/cmake/my_project_amrConfig-version.cmake
+[0.065s] -- Up-to-date: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/package.xml
+[0.065s] Invoked command in '/home/arm/amr_ws/build/my_project_amr' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/amr_ws/build/my_project_amr

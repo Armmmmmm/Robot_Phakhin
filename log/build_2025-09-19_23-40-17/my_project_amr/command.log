@@ -1,0 +1,6 @@
+Invoking command in '/home/arm/amr_ws/build/my_project_amr': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/amr_ws/src/my_project_amr -DCMAKE_INSTALL_PREFIX=/home/arm/amr_ws/install/my_project_amr
+Invoked command in '/home/arm/amr_ws/build/my_project_amr' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/amr_ws/src/my_project_amr -DCMAKE_INSTALL_PREFIX=/home/arm/amr_ws/install/my_project_amr
+Invoking command in '/home/arm/amr_ws/build/my_project_amr': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/amr_ws/build/my_project_amr -- -j12 -l12
+Invoked command in '/home/arm/amr_ws/build/my_project_amr' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/amr_ws/build/my_project_amr -- -j12 -l12
+Invoking command in '/home/arm/amr_ws/build/my_project_amr': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/amr_ws/build/my_project_amr
+Invoked command in '/home/arm/amr_ws/build/my_project_amr' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/amr_ws/build/my_project_amr

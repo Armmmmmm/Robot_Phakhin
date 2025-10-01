@@ -1,0 +1,116 @@
+[0.007s] Invoking command in '/home/arm/amr_ws/build/my_project_amr': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/amr_ws/src/my_project_amr -DCMAKE_INSTALL_PREFIX=/home/arm/amr_ws/install/my_project_amr
+[0.041s] -- The C compiler identification is GNU 11.4.0
+[0.078s] -- The CXX compiler identification is GNU 11.4.0
+[0.082s] -- Detecting C compiler ABI info
+[0.133s] -- Detecting C compiler ABI info - done
+[0.138s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.138s] -- Detecting C compile features
+[0.138s] -- Detecting C compile features - done
+[0.140s] -- Detecting CXX compiler ABI info
+[0.194s] -- Detecting CXX compiler ABI info - done
+[0.199s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.199s] -- Detecting CXX compile features
+[0.199s] -- Detecting CXX compile features - done
+[0.200s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.433s] -- Found Python3: /home/arm/.espressif/python_env/idf5.5_py3.10_env/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.489s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.514s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.517s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.522s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.529s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.539s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.566s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.568s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.582s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.588s] -- Looking for pthread.h
+[0.640s] -- Looking for pthread.h - found
+[0.640s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.691s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.692s] -- Found Threads: TRUE  
+[0.723s] -- Found xacro: 2.0.13 (/opt/ros/humble/share/xacro/cmake)
+[0.724s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[0.746s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.766s] -- Found ros2_control: 2.51.0 (/opt/ros/humble/share/ros2_control/cmake)
+[0.766s] -- Found controller_manager: 2.51.0 (/opt/ros/humble/share/controller_manager/cmake)
+[0.854s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.918s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.918s] -- Configured cppcheck include dirs: 
+[0.919s] -- Configured cppcheck exclude dirs and/or files: 
+[0.919s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.919s] -- Added test 'lint_cmake' to check CMake code style
+[0.919s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.920s] -- Added test 'uncrustify' to check C / C++ code style
+[0.920s] -- Configured uncrustify additional arguments: 
+[0.921s] -- Added test 'xmllint' to check XML markup files
+[0.921s] -- Configuring done
+[0.926s] -- Generating done
+[0.928s] -- Build files have been written to: /home/arm/amr_ws/build/my_project_amr
+[0.936s] Invoked command in '/home/arm/amr_ws/build/my_project_amr' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/amr_ws/src/my_project_amr -DCMAKE_INSTALL_PREFIX=/home/arm/amr_ws/install/my_project_amr
+[0.937s] Invoking command in '/home/arm/amr_ws/build/my_project_amr': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/amr_ws/build/my_project_amr -- -j12 -l12
+[0.973s] [ 50%] [32mBuilding CXX object CMakeFiles/laser_filter_node.dir/src/laser_filter_node.cpp.o[0m
+[6.203s] [100%] [32m[1mLinking CXX executable laser_filter_node[0m
+[6.451s] [100%] Built target laser_filter_node
+[6.459s] Invoked command in '/home/arm/amr_ws/build/my_project_amr' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/amr_ws/build/my_project_amr -- -j12 -l12
+[6.467s] Invoking command in '/home/arm/amr_ws/build/my_project_amr': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/amr_ws/build/my_project_amr
+[6.471s] -- Install configuration: ""
+[6.472s] -- Installing: /home/arm/amr_ws/install/my_project_amr/lib/my_project_amr/laser_filter_node
+[6.473s] -- Set runtime path of "/home/arm/amr_ws/install/my_project_amr/lib/my_project_amr/laser_filter_node" to ""
+[6.473s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes
+[6.473s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes/Left_Wheel.STL
+[6.474s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes/Lidar_Link.STL
+[6.474s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes/Right_Wheel.STL
+[6.474s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes/base_footprint.STL
+[6.474s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/meshes/base_link.STL
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/AMR_project_release_Mk2.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/mediguide_Mk7.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/Security_Robot_Mark_20 .bak
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/AMR_project_release_Mk6.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/AllPart_ROS_1.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/trackbot_URDF_V0.3.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/MK_1.SLDASM.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/Gazabo_plugin.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/Security_Robot_Mark_20.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/command.txt
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/lidar.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/robotCore.urdf.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/inertial_macros.xacro
+[6.475s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/urdf/ros2_control.xacro
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/simulation.launch.py
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/amr_rviz.launch.py
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/rsp.launch.py
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/test_robot.launch.py
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/view_map.launch.py
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/cartographer.launch.py
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/amr_gazebo.launch.py
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/launch/amr_simulation.launch.py
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/controllers.yaml
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/mapper_params_online_async.yaml
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/ekf.yaml
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/nav2_params.yaml
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/map
+[6.476s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/map/my_map_serial.posegraph
+[6.479s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/map/my_map_serial.data
+[6.480s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/map/my_map_save.yaml
+[6.480s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/config/map/my_map_save.pgm
+[6.480s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/worlds
+[6.480s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/worlds/map.world
+[6.480s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/worlds/Model2.world
+[6.480s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/ament_index/resource_index/package_run_dependencies/my_project_amr
+[6.480s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/ament_index/resource_index/parent_prefix_path/my_project_amr
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/environment/ament_prefix_path.sh
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/environment/ament_prefix_path.dsv
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/environment/path.sh
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/environment/path.dsv
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/local_setup.bash
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/local_setup.sh
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/local_setup.zsh
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/local_setup.dsv
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/package.dsv
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/ament_index/resource_index/packages/my_project_amr
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/cmake/my_project_amrConfig.cmake
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/cmake/my_project_amrConfig-version.cmake
+[6.481s] -- Installing: /home/arm/amr_ws/install/my_project_amr/share/my_project_amr/package.xml
+[6.482s] Invoked command in '/home/arm/amr_ws/build/my_project_amr' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/amr_ws/build/my_project_amr

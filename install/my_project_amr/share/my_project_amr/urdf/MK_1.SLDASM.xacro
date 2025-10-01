@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot
+  name="MK_1.SLDASM" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="4.07638886507177E-17 -6.84952276009858E-17 0.127121555362686"
+        rpy="0 0 0" />
+      <mass
+        value="5.92814249088" />
+      <inertia
+        ixx="0.0913941180915487"
+        ixy="4.741216676662E-09"
+        ixz="-4.96105082726403E-18"
+        iyy="0.0956840331658627"
+        iyz="-2.21150438399293E-18"
+        izz="0.0731324162293313" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/arm/amr_ws/src/my_project_amr/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/arm/amr_ws/src/my_project_amr/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="Left_Wheel">
+    <inertial>
+      <origin
+        xyz="9.49370781721103E-18 0 -0.00740275119000589"
+        rpy="0 0 0" />
+      <mass
+        value="0.182388273135665" />
+      <inertia
+        ixx="0.000249311770302259"
+        ixy="2.18331936784292E-20"
+        ixz="-1.72994435473091E-20"
+        iyy="0.000249311770302259"
+        iyz="-3.38804009784511E-20"
+        izz="0.000483392368680747" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/arm/amr_ws/src/my_project_amr/meshes/Left_Wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/arm/amr_ws/src/my_project_amr/meshes/Left_Wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Left_Wheel_Joint"
+    type="continuous">
+    <origin
+      xyz="0 0.20792 -0.0465"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Left_Wheel" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Right_Wheel">
+    <inertial>
+      <origin
+        xyz="-4.5842097039898E-17 -2.77555756156289E-17 0.00740275119000586"
+        rpy="0 0 0" />
+      <mass
+        value="0.182388273135665" />
+      <inertia
+        ixx="0.000249311770302259"
+        ixy="6.37054530623231E-21"
+        ixz="-1.56169873491099E-18"
+        iyy="0.000249311770302259"
+        iyz="-6.27592273233185E-20"
+        izz="0.000483392368680747" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/arm/amr_ws/src/my_project_amr/meshes/Right_Wheel.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/arm/amr_ws/src/my_project_amr/meshes/Right_Wheel.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Right_Wheel_Joint"
+    type="continuous">
+    <origin
+      xyz="0 -0.20792 -0.0465"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Right_Wheel" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="base_footprint">
+    <inertial>
+      <origin
+        xyz="3.69772020893866E-17 -4.46333025735561E-17 0.288979003109663"
+        rpy="0 0 0" />
+      <mass
+        value="4.5975057884253" />
+      <inertia
+        ixx="0.0903442435488375"
+        ixy="-1.09019132087255E-18"
+        ixz="-1.23150856598465E-18"
+        iyy="0.0938957907642198"
+        iyz="-2.15556397398566E-18"
+        izz="0.0716871300138276" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/arm/amr_ws/src/my_project_amr/meshes/base_footprint.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="file:///home/arm/amr_ws/src/my_project_amr/meshes/base_footprint.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_footprint_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 -0.11"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="base_footprint" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+
+  <ros2_control name="gazebo_ros2_control" type="system">
+    <hardware>
+      <plugin>gazebo_ros2_control/GazeboSystem</plugin>
+    </hardware>
+    <joint name="Left_Wheel_Joint">
+      <command_interface name="velocity">
+        <param name="min">-1</param>
+        <param name="max">1</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+    <joint name="Right_Wheel_Joint">
+      <command_interface name="velocity">
+        <param name="min">-1</param>
+        <param name="max">1</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+  </ros2_control>
+
+  <gazebo>
+    <plugin name="gazebo_ros2_control" filename="libgazebo_ros2_control.so">
+      <parameters>$(find my_project_amr)/config/controllers.yaml</parameters>
+    </plugin>
+  </gazebo>
+</robot>
